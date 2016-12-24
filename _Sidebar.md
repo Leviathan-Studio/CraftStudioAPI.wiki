@@ -7,4 +7,4 @@
 
 ○ Converter
 
-  - [Convert CraftStudio's Model(s) and Animation(s)](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Export-CraftStudio's-Model(s)---Animation(s)-and-Texture)
+  - [Convert CraftStudio's Model(s) and Animation(s)](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Convert-CraftStudio's-Model(s)-and-Animation(s))
