@@ -1,1 +1,0 @@
-[Export CraftStudio's Model(s) Animation(s) and Texture](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Export-CraftStudio's-Model(s)---Animation(s)-and-Texture)
