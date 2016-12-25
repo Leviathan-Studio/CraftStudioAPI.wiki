@@ -8,4 +8,4 @@ For more information you can contact [@ZeAmateis](twitter.com/ZeAmateis)
 
 The Wiki still in progress ! 25/12/16
 
-![](https://dl.dropboxusercontent.com/u/51292197/CraftStudio%20Converter/Images/2016-12-24_20-14-02.gif)
+[_**DEMO GIF**_](https://dl.dropboxusercontent.com/u/51292197/CraftStudio%20Converter/Images/2016-12-24_20-14-02.gif)
