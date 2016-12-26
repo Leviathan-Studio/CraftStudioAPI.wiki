@@ -98,7 +98,7 @@ public class TileEntityBlockTest extends TileEntity implements IAnimated, ITicka
 
 ####Explanations
 
-You need to implements IAnimated from library, and ITickage `net.minecraft.util.ITickable`
+You need to implements IAnimated from library, and ITickable `net.minecraft.util.ITickable`
 
 Create the field `animHandler` with your custom AnimationHandler, here `AnimationHandlerTest`
 <br/>
