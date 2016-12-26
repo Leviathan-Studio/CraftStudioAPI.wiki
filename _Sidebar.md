@@ -1,17 +1,14 @@
 [○ Home](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki)
 
 ○ CraftStudio
-   
    - [Export CraftStudio's Model(s) Animation(s) and Texture](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Export-CraftStudio's-Model(s)---Animation(s)-and-Texture)
 
 
 ○ Converter
-
   - [Convert CraftStudio's Model(s) and Animation(s)](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Convert-CraftStudio's-Model(s)-and-Animation(s))
 
 
 ○ Minecraft Forge
-
   - [Example Mod](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test)
   - [EN] Tutorials
      * [How to animate a block](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/How-to-animate-a-block)
