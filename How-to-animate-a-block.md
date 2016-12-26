@@ -219,4 +219,4 @@ Register TESR in ClientProxy `init()` method to bind model renderer to custom bl
 
 And... TA DAAAAAAAAAAA !
 
-[_**DEMO GIF**_](http://i.imgur.com/NlDlMrI.gif)
+![](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/blob/master/images/animatedBlock.gif)
