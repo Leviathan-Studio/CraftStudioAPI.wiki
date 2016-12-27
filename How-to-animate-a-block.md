@@ -214,8 +214,9 @@ And don't forget to call the `render()` method of your custom block !
 <br/>
 Register TESR in ClientProxy `init()` method to bind model renderer to custom block
 <br/>
->ClientRegistry.bindTileEntitySpecialRenderer(TileEntityBlockTest.class, new TileEntityBlockTestRenderer());
->
+```java
+ClientRegistry.bindTileEntitySpecialRenderer(TileEntityBlockTest.class, new TileEntityBlockTestRenderer());
+```
 
 And... TA DAAAAAAAAAAA !
 
