@@ -8,7 +8,7 @@ First, you need to create a simple block and add a TileEntity
 <br/>
 (I'll not show you how to register block or tile entity, you must know how to do it)
 
-```
+```java
 import net.minecraft.block.Block;
 import net.minecraft.block.ITileEntityProvider;
 import net.minecraft.block.material.Material;
@@ -72,7 +72,7 @@ Now create your TileEntity class
 
 ### TileEntity Class
 
-```
+```java
 import lib.craftstudio.common.IAnimated;
 import lib.craftstudio.common.animation.AnimationHandler;
 import net.minecraft.tileentity.TileEntity;
@@ -114,7 +114,7 @@ Now create your AnimationHandler class
 
 ### AnimationHandler Class
 
-```
+```java
 import java.util.HashMap;
 
 import lib.craftstudio.common.IAnimated;
@@ -169,7 +169,7 @@ And now, final thing, the TESR class
 
 ### TESR Class
 
-```
+```java
 
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer;
@@ -219,4 +219,7 @@ Register TESR in ClientProxy `init()` method to bind model renderer to custom bl
 
 And... TA DAAAAAAAAAAA !
 
+<details> 
+  <summary>Demo Spoiler</summary>
 ![](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/blob/master/images/animatedBlock.gif)
+</details>
