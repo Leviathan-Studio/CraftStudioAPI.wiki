@@ -13,3 +13,6 @@
   - [EN] Tutorials
      * [How to animate a block](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/How-to-animate-a-block)
      * How to animate an entity (W.I.P)
+  - Tips & Tricks
+     * [Entity](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Entity's-Tips-&-Tricks)
+     * Block (W.I.P)
