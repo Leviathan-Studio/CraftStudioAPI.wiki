@@ -2,6 +2,8 @@
 
 [○ Converter Updates/Release](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Converter-Updates-Release)
 
+[○ Library Updates/Release](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Library-Updates-Release)
+
 ○ CraftStudio
    - [Export CraftStudio's Model(s) Animation(s) and Texture](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Export-CraftStudio's-Model(s)---Animation(s)-and-Texture)
 
