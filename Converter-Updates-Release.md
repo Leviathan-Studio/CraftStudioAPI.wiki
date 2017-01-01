@@ -14,6 +14,6 @@ Linux/Mac(.jar) [link](https://dl.dropboxusercontent.com/u/51292197/CraftStudio%
 
 <details> 
   <summary>v1.0</summary>
-   Fix bug on CraftStudio json export if file is loaded by the converter
-   Added version checker
+   • Fix bug on CraftStudio json export if file is loaded by the converter<br>
+   • Added version checker
 </details> 
