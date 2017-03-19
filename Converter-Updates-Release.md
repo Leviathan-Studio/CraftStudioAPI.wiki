@@ -4,9 +4,9 @@
 
 ####Download
 
-Windows (.exe): [Link](https://dl.dropboxusercontent.com/u/51292197/CraftStudio%20Converter/download/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.exe)
+Windows (.exe): [Link](https://www.dropbox.com/s/60ttw8roy8xx7ug/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.exe?dl=0)
 
-Linux/Mac(.jar) [link](https://dl.dropboxusercontent.com/u/51292197/CraftStudio%20Converter/download/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.jar)
+Linux/Mac(.jar) [link](https://www.dropbox.com/s/60ttw8roy8xx7ug/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.jar?dl=0)
 
 ***
 
