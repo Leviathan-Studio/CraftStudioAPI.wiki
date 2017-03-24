@@ -4,7 +4,7 @@
 
 ####Download
 
-Download is only available in the converter frame, just click on the "_Download CS Lib_" button
+Download it here: https://www.dropbox.com/s/nh8vfd0n0t9zkkc/lib.zip?dl=0
 
 ***
 
