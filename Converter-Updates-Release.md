@@ -4,13 +4,19 @@
 
 ####Download
 
-Windows (.exe): [Link](https://www.dropbox.com/s/60ttw8roy8xx7ug/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.exe?dl=0)
+Windows (.exe): [Link](http://leviathan-studio.com/amateis/craftstudio-converter/download/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.exe)
 
-Linux/Mac(.jar) [link](https://www.dropbox.com/s/60ttw8roy8xx7ug/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.jar?dl=0)
+Linux/Mac(.jar) [link](http://leviathan-studio.com/amateis/craftstudio-converter/download/%5BLeviathan-Studio%5D%20CraftStudio%20Converter.jar)
 
 ***
 
 ###Changelogs
+
+<details> 
+  <summary>v1.1</summary>
+   • Fix all dropbox's links broken
+</details> 
+
 
 <details> 
   <summary>v1.0</summary>
