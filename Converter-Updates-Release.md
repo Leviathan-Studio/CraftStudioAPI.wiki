@@ -1,6 +1,8 @@
-# Actual Version: 1.0
+# Actual Version: 1.1
 
 ***
+
+**NOTE: If you have downloaded the converter before the 25 march 2017, you need to re download the newest version.**
 
 ####Download
 
