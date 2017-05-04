@@ -24,9 +24,6 @@ Here it's **60**
 
 And voilà !
 
-<details> 
-  <summary>Demo Spoiler</summary>
 ![](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/blob/master/images/tips/tipsEntityRandomAnim.gif)
-</details>
 
 ***
