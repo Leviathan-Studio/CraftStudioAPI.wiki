@@ -222,5 +222,5 @@ And... TA DAAAAAAAAAAA !
 
 <details> 
   <summary>Demo Spoiler</summary>
-![](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/blob/master/images/animatedBlock.gif)
+![](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/blob/master/images/animatedBlock.gif?raw=true)
 </details>
