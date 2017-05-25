@@ -10,5 +10,5 @@ And don't forget to export the model's texture:
 >/export texture
 >
 
-For more informations on CraftStudio command go to: https://bitbucket.org/sparklinlabs/craftstud.io/wiki/Reference/Model_Export
+For more informations on CraftStudio commands go to: https://bitbucket.org/sparklinlabs/craftstud.io/wiki/Reference/Model_Export
 
