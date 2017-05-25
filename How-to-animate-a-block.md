@@ -56,7 +56,7 @@ public class BlockTest extends Block implements ITileEntityProvider
 }
 ```
 
-####Explanations
+## Explanations
 
 `isOpaqueCube()` Used for the TESR, for a non opaque cube (thx captain')
 <br/>
@@ -96,7 +96,7 @@ public class TileEntityBlockTest extends TileEntity implements IAnimated, ITicka
 }
 ```
 
-####Explanations
+## Explanations
 
 You need to implements IAnimated from library, and ITickable `net.minecraft.util.ITickable`
 
@@ -112,52 +112,19 @@ Now create your AnimationHandler class
 
 ***
 
+### AnimationHandler Class
+
 W.I.P for the newest version of API
+
+***
 
 ### TESR Class
 
-```java
+W.I.P for the newest version of API
 
-import net.minecraft.client.renderer.GlStateManager;
-import net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer;
-import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.fml.relauncher.Side;
-import net.minecraftforge.fml.relauncher.SideOnly;
+***
 
-@SideOnly(Side.CLIENT)
-public class TileEntityBlockTestRenderer extends TileEntitySpecialRenderer<TileEntityBlockTest>
-{
-    private final ModelBlockTest modelTest = new ModelBlockTest();
-
-    @Override
-    public void renderTileEntityAt(TileEntityBlockTest tileEntity, double x, double y, double z, float partialTicks, int destroyStage) {
-        this.bindTexture(new ResourceLocation("testmod", "textures/block/blockTest.png"));
-        GlStateManager.pushMatrix();
-        GlStateManager.translate(x + 0.5D, y + 1, z + 0.5D);
-        GlStateManager.scale(0.5D, 0.5D, 0.5D);
-        this.modelTest.render(tileEntity);
-        GlStateManager.popMatrix();
-    }
-}
-```
-
-###Explanations
-
-In the TileEntitySpecialRenderer extended class I've added generic parameter of my TileEntity custom block class, like
-<br/>
-TileEntitySpecialRenderer<TileEntityBlockTest>
-<br/>
-Declare a new field of your custom Model class generated with the CraftStudio converter
-<br/><br/>
-And in the `renderTileEntityAt()` bind your custom block texture,
-<br/>
-Set the position of your block based on the double parameters of the method with `GlStateManager.translate()`
-<br/>
-Resize it if necessary with `GlStateManager.scale()` function
-<br/>
-And don't forget to call the `render()` method of your custom block !
-
-####Tips:
+## Tips:
 <br/>
 Register TESR in ClientProxy `init()` method to bind model renderer to custom block
 <br/>
