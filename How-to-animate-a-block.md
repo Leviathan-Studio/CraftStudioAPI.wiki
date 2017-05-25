@@ -112,60 +112,7 @@ Now create your AnimationHandler class
 
 ***
 
-### AnimationHandler Class
-
-```java
-import java.util.HashMap;
-
-import lib.craftstudio.common.IAnimated;
-import lib.craftstudio.common.animation.AnimationHandler;
-import lib.craftstudio.common.animation.Channel;
-
-/**
- * The Animation handler class to register all animations you want in static
- * method
- */
-public class AnimationHandlerTest extends AnimationHandler
-{
-    public AnimationHandlerTest(IAnimated entity) {
-        super(entity);
-    }
-
-    /** Map with all the animations. */
-    public static HashMap<String, Channel> animChannels = new HashMap<>();
-
-    /** Register the animation(s) */
-    static {
-        AnimationHandlerTest.animChannels.put("block", new ChannelBlockAnimation("block", 30.0F));
-        AnimationHandlerTest.animChannels.put("idle", new ChannelIdleAnimation("idle", 30.0F));
-    }
-
-    @Override
-    public void executeAnimation(String name, float startingFrame) {
-        super.executeAnimation(AnimationHandlerTest.animChannels, name, startingFrame);
-    }
-
-    @Override
-    public void stopAnimation(String name) {
-        super.stopAnimation(AnimationHandlerTest.animChannels, name);
-    }
-
-}
-```
-
-#### Explanations
-
-Extends your class with the AnimationHandler library class
-<br/>
-Create a `HashMap` who will contain your animation name and the Channel class generated with the CraftStudio Converter
-<br/>
-Add a static method to put your animations channels in the HashMap
-<br/>
-Here for example I have `block` and `idle` testing animations registered
-
-And now, final thing, the TESR class
-
-***
+W.I.P for the newest version of API
 
 ### TESR Class
 
