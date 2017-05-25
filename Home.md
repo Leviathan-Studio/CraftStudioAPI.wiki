@@ -1,11 +1,9 @@
-Welcome to the CraftStudio-Converter-Forge-Test wiki!
+Welcome to the CraftStudio API official wiki!
 
-In this wiki I will explain you how to create an entity or a block with the CraftStudio Converter
+In this wiki I will explain you how to create an entity or a block with the CraftStudio API, and show you some tips and tricks !
 
-[**Download/Infos**](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Converter-Updates-Release)
+For more informations you can contact [@ZeAmateis](twitter.com/ZeAmateis) or [@Timmypote](twitter.com/Timmypote)
 
-For more information you can contact [@ZeAmateis](twitter.com/ZeAmateis)
-
-The Wiki still in progress ! 25/12/16
+Rewrite in progress ! 25/05/17
 
 ![](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/blob/master/images/demo.gif)
