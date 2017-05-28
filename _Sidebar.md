@@ -9,16 +9,24 @@
   - [FR/EN] [Example Mod](https://github.com/Leviathan-Studio/CraftStudioAPI)
   - [EN] Tutorials
      * [How to register your resources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-register-your-resources)
-     * How to render and animate an entity (W.I.P)
-     * How to render and animate a block (W.I.P)
+     - Entities
+         * Add a render to an entity (W.I.P)
+         * How to animate an entity (W.I.P)
+     - Blocks
+         * Add a render to a block (W.I.P)
+         * How to animate a block (W.I.P)
   - [EN] Tips & Tricks
      * Block (W.I.P)
      * [Entity](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Entity's-Tips-&-Tricks)
 
   - [FR] Tutoriels
      * [Comment enregistrer vos ressources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources)
-     * Comment rendre et animer une entité (W.I.P)
-     * Comment rendre et animer un bloc (W.I.P)
+     - Entités
+        * [Ajouter un rendu à une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-ajouter-votre-mod%C3%A8le-CraftStudio-%C3%A0-une-entit%C3%A9)
+        * Comment animer une entité (W.I.P)
+     - Blocs
+        * Ajouter un rendu à un bloc (W.I.P)
+        * Comment animer un bloc (W.I.P)
   - [FR] Trucs & Astuces
      * Bloc (W.I.P)
      * Entité (W.I.P)
