@@ -7,6 +7,7 @@ For more informations you can contact [@ZeAmateis](twitter.com/ZeAmateis) or [@T
 
 Rewrite in progress ! 28/05/17
 
+***
 [FR]
 Bienvenue sur le wiki officiel de l'API CraftStudio pour Minecraft !
 
