@@ -8,12 +8,12 @@
 ○ Minecraft Forge
   - [FR/EN] [Example Mod](https://github.com/Leviathan-Studio/CraftStudioAPI)
   - [EN] Tutorials
+     * [How to register your resources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-register-your-resources)
      * How to render and animate a block (W.I.P)
      * How to render and animate an entity (W.I.P)
   - [EN] Tips & Tricks
      * Block (W.I.P)
      * [Entity](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Entity's-Tips-&-Tricks)
-
 
   - [FR] Tutoriels
      * [Comment enregistrer vos ressources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources)
