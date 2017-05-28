@@ -16,6 +16,7 @@
 
 
   - [FR] Tutoriels
+     * [Comment enregistrer vos ressources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources)
      * Comment rendre et animer un bloc (W.I.P)
      * Comment rendre et animer une entité (W.I.P)
   - [FR] Trucs & Astuces
