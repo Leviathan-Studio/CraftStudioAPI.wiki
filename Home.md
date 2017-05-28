@@ -1,5 +1,5 @@
 [EN]
-Welcome to the CraftStudio API for Minecraft official wiki!
+Welcome to the official wiki for the Minecraft CraftStudio API!
 
 In this wiki I will explain you how to create an entity or a block with the CraftStudio API, and show you some tips and tricks !
 
