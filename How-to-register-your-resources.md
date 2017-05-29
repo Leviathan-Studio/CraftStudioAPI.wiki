@@ -36,7 +36,7 @@ public class Mod_Test
 }
 ```
 
-As you may as seen, we need to add two methods:
+As you may seen, we need to add two methods:
 
 ```java
 
@@ -49,11 +49,11 @@ As you may as seen, we need to add two methods:
  public static void registerAnimations(RegistryEvent.Register<CSReadedAnim> e) {}
 ```
 
-These methods are used to register your resources for the properly uses in your project. 
-Like we register a block, an item or an entity in the `registry` of forge.
+These methods are used to register your resources in order to use them in your project. 
+The same way we register a block, an item or an entity in the `registry` of forge.
 
 
-### _**Be sure there are **statics** to correctly register resources in the API !**_
+### _**Be sure that these methods are **statics** to register resources in the API !**_
 
 
 Now, we need to create two same methods (for the name) in your _proxy_ classes
@@ -94,7 +94,7 @@ public class ClientProxy extends CommonProxy
 In the ClientProxy,
 Start to instaciate the `CSRegistryHelper` class and define your mod id in the constructor
 
-And call `register` method to correctly... register (thx captain' obvious) your resources in the API
+And call `register` method to register (thx captain' obvious) your resources in the API
 
 ```java 
 registry.register(resourceTypeIn, renderTypeIn, resourceIn);
