@@ -2,7 +2,37 @@ Nous allons voir comment simplement ajouter l'API et ainsi l'utiliser pour votre
 
 ***
 
-## Ajouter l'API en tant que "Librarie" sur Eclipse
+## Utilisation du build.gradle
+
+Ajoutez ces lignes dans le build.gradle:
+
+```gradle
+repositories {
+    maven {
+        name = "leviathan"
+        url = "http://maven.leviathan-studio.com/artifactory/leviathan/"
+    }
+}
+
+dependencies {
+   compile 'com.leviathanstudio.:CraftStudio:${version}-mc${mcversion}:dev'
+}
+```
+
+Puis changez deux paramètres:
+
+`${version}` par la version de l'API (Ex: `0.1.42`)<br>
+`${mcversion}` par la version de Minecraft, (Ex: `1.11.2`)
+
+Vous devriez avoir: `com.leviathanstudio:CraftStudio:0.1.42-mc1.11.2-beta`
+
+Pas de panique vous pourrez retrouver la liste des versions [ICI](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
+
+Une fois ces lignes ajoutées, lancez simplement un `gradlew setupDecompWorkspace` suivit de `gradlew eclipse`
+
+_Vous voilà prêt pour démarrer votre projet !_
+
+## Ajouter manuellement l'API
 
 Commencez par vous rendre dans les `paramètres` de votre workspace
 
