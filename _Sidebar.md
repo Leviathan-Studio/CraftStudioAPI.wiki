@@ -18,6 +18,7 @@
      - Blocks
          * Add a render to a block (W.I.P)
          * How to animate a block (W.I.P)
+     * [Distibute your mod with the API](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Distribute-your-mod-with-the-API)
   - [EN] Tips & Tricks
      * Block (W.I.P)
      * [Entity](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Entity's-Tips-&-Tricks)
