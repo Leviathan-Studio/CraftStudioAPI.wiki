@@ -15,14 +15,14 @@ repositories {
 }
 
 dependencies {
-   compile 'com.leviathanstudio.:CraftStudio:${version}-mc${mcversion}:dev'
+   compile 'com.leviathanstudio.:CraftStudio:[API-VERSION]-mc[MINECRAFT-VERSION]:dev'
 }
 ```
 
 Puis changez deux paramètres:
 
-`${version}` par la version de l'API (Ex: `0.1.42`)<br>
-`${mcversion}` par la version de Minecraft, (Ex: `1.11.2`)
+`[API-VERSION]` par la version de l'API (Ex: `0.1.42`)<br>
+`[MINECRAFT-VERSION]` par la version de Minecraft, (Ex: `1.11.2`)
 
 Vous devriez avoir: `com.leviathanstudio:CraftStudio:0.1.42-mc1.11.2-beta`
 
