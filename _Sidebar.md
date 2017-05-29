@@ -12,7 +12,7 @@
   - [EN] Tutorials
      * [How to register your resources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-register-your-resources)
      - Entities
-         * Add a render to an entity (W.I.P)
+         * [Add a render to an entity](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Add-a-render-to-an-entity)
          * How to animate an entity (W.I.P)
      - Blocks
          * Add a render to a block (W.I.P)
