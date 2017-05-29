@@ -30,6 +30,7 @@
      - Blocs
         * Ajouter un rendu à un bloc (W.I.P)
         * Comment animer un bloc (W.I.P)
-  - [FR] Trucs & Astuces
+     * [Distribuer votre mod avec l'API](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Distribuer-votre-mod-avec-l'API)
+  - [FR] Trucs et astuces
      * Bloc (W.I.P)
      * Entité (W.I.P)
