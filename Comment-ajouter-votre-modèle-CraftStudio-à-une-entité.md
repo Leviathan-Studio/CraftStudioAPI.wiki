@@ -1,47 +1,48 @@
-Nous allons voir comment ajouter un simple rendu de votre modèle CraftStudio à une entité
+We are going to see how to add a simple render of your CraftStudio model to an entity.
 
 ***
 
-## Pré-requis
+## Requirements
 
-Vous allez avoir besoin de créer une simple entité, nous ne détaillerons pas le processus complet ici, pour un gain a temps, mais vous pourrez trouver un tutoriel facilement adaptable pour la version 1.11.2, disponible sur [MinecraftForgeFrance](https://www.minecraftforgefrance.fr/showthread.php?tid=648)
+You'll need to create a simple entity, we aren't going to see the complete process here, to gain time, but you can find good tuturial online.
 
 ***
 
-## La classe du Rendu
+## Render class
 
-Rendez vous dans la classe qui gère le rendu de votre entité:
+Go to the render class of your entity:
 
 ```java
 public class RenderTest<T extends EntityTest> extends RenderLiving<T>
 {
     public RenderTest(RenderManager manager) {
-        super(manager, new ModelCraftStudio(Mod_Test.MODID, "mon_modele", 64, 32), 0.5F);
+        super(manager, new ModelCraftStudio(ModTutorial.MODID, "my_model", 64, 32), 0.5F);
     }
 }
 ```
+As you can see, we just need to replace `ModelBase` by `ModelCraftStudio`.
 
-Comme vous avez pour le remarquer nous avons simplement besoin de changer le `ModelBase` par `ModelCraftStudio`
-Simple n'est-ce pas ?
+The API load your [registered resources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-register-your-resources) before the game pre-init to create the 3D render in Minecraft.
 
-L'API ce charge en amont de lire vos [ressources enregistrées](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources) pour en créer le rendu 3D dans le monde.
-
-Nous avons cependant besoin de définir quelques paramètres au constructeur de la classe `ModelCraftStudio`
+We must give some parameters to the constructor of `ModelCraftStudio`.
 
 ```java
 new ModelCraftStudio(modidIn, resourceIn, textureWidth, textureHeight);
 ```
 
-Le premier paramètre `modidIn` est l'id de votre mod,
-`resourceIn` est le nom de votre modèle 3D enregistré précédemment
-`textureWidth` et `textureHeight` sont respectivement la largeur et la hauteur de la texture de votre modèle
+`modidIn` is the id of your mod,
+`resourceIn` is the name of your 3D model previously registered,
+`textureWidth` and `textureHeight` are the width and heigth of your texture.
 
-_**Astuce:**_ Si la texture possède la même largeur et hauteur, vous pourrez alors n'indiquer qu'un seul paramètre pour la taille de la texture:
+_**Tip:**_ If the texture is a square, width is the same as height, you can use the function:
+```java
+new ModelCraftStudio(modidIn, resourceIn, textureWidthAndHeigth);
+```
 
 Exemple:
 ```java
-new ModelCraftStudio(ModTutoriel.MODID, "mon_modele", 64);
+new ModelCraftStudio(ModTutorial.MODID, "my_model", 64);
 ```
-Voilà vous avez correctement ajouter le modèle CraftStudio à votre entité !
+And Voilà ! You now have added your CraftStudio model to your entity !
 
-Si vous voulez l'animer ça ce passe [par là](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-animer-une-entit%C3%A9)
+If you want to animate it, [it's here]()!
