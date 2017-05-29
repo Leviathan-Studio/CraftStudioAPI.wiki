@@ -10,6 +10,7 @@
 ○ Minecraft Forge
   - [FR/EN] [Example Mod](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/master/src/mod)
   - [EN] Tutorials
+     * [Add the API to your project](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Add-the-API-to-your-project)
      * [How to register your resources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-register-your-resources)
      - Entities
          * [Add a render to an entity](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Add-a-render-to-an-entity)
