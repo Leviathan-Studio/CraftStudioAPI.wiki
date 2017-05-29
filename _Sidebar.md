@@ -22,7 +22,7 @@
      * [Entity](https://github.com/Leviathan-Studio/CraftStudio-Converter-Forge-Test/wiki/Entity's-Tips-&-Tricks)
 
   - [FR] Tutoriels
-     * [Ajouet l'API à votre projet](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Ajouter-l'API-%C3%A0-votre-projet)
+     * [Ajouter l'API à votre projet](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Ajouter-l'API-%C3%A0-votre-projet)
      * [Comment enregistrer vos ressources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources)
      - Entités
         * [Ajouter un rendu à une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-ajouter-votre-mod%C3%A8le-CraftStudio-%C3%A0-une-entit%C3%A9)
