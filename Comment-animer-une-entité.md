@@ -104,7 +104,7 @@ Vous avez aussi la possibilité d'ajouter une animation inversé à votre entit�
 this.getAnimationHandler().addAnim(ExempleMod.MODID, "nouvelle_animation_inversée", "animation_qui_doit_etre_inversée");
 ```
 
-Encore une fois un exemple parlant, le deuxième paramètre qui être le nom de la nouvelle animation, celle qui sera inversée
+Encore une fois un exemple parlant, le deuxième paramètre doit être le nom de la nouvelle animation, celle qui sera inversée
 
 ```java
 this.getAnimationHandler().addAnim(ExampleMod.MODID, "close_door", "open_door");
