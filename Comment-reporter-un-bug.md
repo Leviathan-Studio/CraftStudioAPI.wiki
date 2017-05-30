@@ -17,4 +17,4 @@ Rendez-vous [ICI](https://github.com/Leviathan-Studio/CraftStudioAPI/issues), et
 * Si vous ne trouver pas votre bug,
 
 ### 3. Créer une nouvelle `issue`.
-Nous vous invitons à créer une nouvelle `issue`. Donnez lui un titre représentatif et une description complète. Si la description n'est pas suffisante, il sera très difficile pour nous de trouver l'origine du bugs et donc de le corriger. Penssez à mettre de screenshots si vous en avez et **restez attentif car nous répondrons très probablement en commantaire** (un mail vous est envoyé par GitHub normalement).
+Nous vous invitons à créer une nouvelle `issue`. Donnez lui un titre représentatif et une description complète. Si la description n'est pas suffisante, il sera très difficile pour nous de trouver l'origine du bugs et donc de le corriger. *Penssez à mettre des screenshots si vous en avez* et **restez attentif, car nous vous répondrons très probablement en commantaire** (un mail vous est envoyé par GitHub quand un commentaire est posté normalement).
