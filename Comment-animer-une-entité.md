@@ -121,7 +121,7 @@ Par exemple si vous devez ajouter une animation où l'entité regarde autour d'e
 Vous avez de la chance car cette animation *custom* est intégré à l'API !
 
 ```java
-this.animHandler.addAnim(ExampleMod.MODID, "lootAt", "le_modele_a_animer", new AnimationLootAt(this, "Head"));
+this.animHandler.addAnim(Mod_Test.MODID, "lootAt", "le_modele_a_animer", new AnimationLootAt(this, "Head"));
 ```
 
 Nous suivons la même démarche que la première fois, nous déclaront le `modid` puis le nom de l'animation ici `lookAt` on défini le modèle qui doit être animé (`le_modele_a_animer`), puis nous créons une nouvelle instance de notre animation codée à la main: `new AnimationLootAt(this, "Head")`<br>
