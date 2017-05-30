@@ -30,7 +30,7 @@
      * [Comment enregistrer vos ressources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources)
      - Entités
         * [Ajouter un rendu à une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-ajouter-votre-mod%C3%A8le-CraftStudio-%C3%A0-une-entit%C3%A9)
-        * Comment animer une entité (W.I.P)
+        * [Comment animer une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-animer-une-entit%C3%A9)
      - Blocs
         * Ajouter un rendu à un bloc (W.I.P)
         * Comment animer un bloc (W.I.P)
