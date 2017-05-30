@@ -86,7 +86,7 @@ Cette méthode est utilisable de différente manière, la [JavDoc](https://levia
 _**Les méthodes `addAnim()` commencent toute par la déclaration de l'ID de votre mod (modid)**_
 
 ```java
-this.getAnimationHandler().addAnim(ExampleMod.MODID, "votre_animation", "le_modele_a_animer", false);
+this.getAnimationHandler().addAnim(Mod_Test.MODID, "votre_animation", "le_modele_a_animer", false);
 ```
 
 Vous l'aurez compris:
@@ -101,13 +101,13 @@ Vous l'aurez compris:
 Vous avez aussi la possibilité d'ajouter une animation inversé à votre entité
 
 ```java
-this.getAnimationHandler().addAnim(ExempleMod.MODID, "nouvelle_animation_inversée", "animation_qui_doit_etre_inversée");
+this.getAnimationHandler().addAnim(Mod_Test.MODID, "nouvelle_animation_inversée", "animation_qui_doit_etre_inversée");
 ```
 
 Encore une fois un exemple parlant, le deuxième paramètre doit être le nom de la nouvelle animation, celle qui sera inversée
 
 ```java
-this.getAnimationHandler().addAnim(ExampleMod.MODID, "close_door", "open_door");
+this.getAnimationHandler().addAnim(Mod_Test.MODID, "close_door", "open_door");
 ```
 
 Pour cet exemple j'ai créé l'animation du nom de `"close_door"` qui est l'animation inversée de `"open_door"`
@@ -137,7 +137,7 @@ Dernière partie de ce tutoriel, lancer l'animation sur notre entité !
 Vous n'avez alors qu'a simplement appeler la fonction `startAnimation()` venant de l'AnimationHandler, petit exemple:
 
 ```java
-this.getAnimationHandler().startAnimation(ExampleMod.MODID, "mon_animation_enregistrée");
+this.getAnimationHandler().startAnimation(Mod_Test.MODID, "mon_animation_enregistrée");
 ```
 
 L'appel de cette méthode se fait dans n'importe quelle fonction que votre entité peut avoir:
@@ -147,7 +147,7 @@ Pourquoi pas dans la fonction `onUpdate()` si vous avez une animation qui doit c
 Vous pourriez aussi avoir besoin de la méthode:
 
 ```java
-if(this.getAnimationHandler().isAnimationActive(ExampleMod.MODID, "mon_animation_enregistrée")) {}
+if(this.getAnimationHandler().isAnimationActive(Mod_Test.MODID, "mon_animation_enregistrée")) {}
 ```
 
 Pour savoir si une animation est active ou non
@@ -155,7 +155,7 @@ Pour savoir si une animation est active ou non
 Ou alors:
 
 ```java
-this.getAnimationHandler().stopAnimation(ExampleMod.MODID, "mon_animation_enregistrée");
+this.getAnimationHandler().stopAnimation(Mod_Test.MODID, "mon_animation_enregistrée");
 ```
 
 Pour simplement stopper l'animation qui est lancée
