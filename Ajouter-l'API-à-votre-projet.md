@@ -24,7 +24,7 @@ Puis changez deux paramètres:
 `[API-VERSION]` par la version de l'API (Ex: `0.1.42`)<br>
 `[MINECRAFT-VERSION]` par la version de Minecraft, (Ex: `1.11.2`)
 
-Vous devriez avoir: `com.leviathanstudio:CraftStudio:0.1.42-mc1.11.2-beta`
+Vous devriez avoir: `com.leviathanstudio:CraftStudio:0.1.47-mc1.11.2-beta`
 
 Pas de panique vous pourrez retrouver la liste des versions [ICI](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
 
