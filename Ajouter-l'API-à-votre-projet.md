@@ -26,7 +26,7 @@ Puis changez deux paramètres:
 
 Vous devriez avoir: `com.leviathanstudio:CraftStudio:0.1.47-mc1.11.2-beta`
 
-Pas de panique vous pourrez retrouver la liste des versions [ICI](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
+Pas de panique vous pourrez retrouver la liste des versions [ICI](https://github.com/Leviathan-Studio/CraftStudioAPI/releases) ou directement sur le [maven](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
 
 Une fois ces lignes ajoutées, lancez simplement un `gradlew setupDecompWorkspace` suivit de `gradlew eclipse`
 
