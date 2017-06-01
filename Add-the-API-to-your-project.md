@@ -26,7 +26,7 @@ Replace `[MINECRAFT-VERSION]` by the minecraft version of the API, (Ex: `1.11.2`
 
 You should have something like this: `com.leviathanstudio:CraftStudio:0.1.42-mc1.11.2-beta`
 
-You can find the list of all version [here](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
+You can find the list of all version [here](https://github.com/Leviathan-Studio/CraftStudioAPI/releases) or directly on the [maven](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
 
 Once you've add these lignes, just launch a `gradlew setupDecompWorkspace` and a `gradlew eclipse`.
 
