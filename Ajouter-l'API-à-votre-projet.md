@@ -21,7 +21,7 @@ dependencies {
 
 Puis changez deux paramètres:
 
-`[API-VERSION]` par la version de l'API (Ex: `0.1.42`)<br>
+`[API-VERSION]` par la version de l'API (Ex: `0.1.47`)<br>
 `[MINECRAFT-VERSION]` par la version de Minecraft, (Ex: `1.11.2`)
 
 Vous devriez avoir: `com.leviathanstudio:CraftStudio:0.1.47-mc1.11.2-beta`
