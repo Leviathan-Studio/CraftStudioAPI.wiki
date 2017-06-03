@@ -6,7 +6,7 @@ First of all, thank for the attnetion you are giving to our API.<br> However, we
 
 We are trying to have the best wiki as possible, the first step is to check what you've done with the wiki. The major point are usually writen in **bold** or *italic*.
 
-You your problem persist, you could come on the [Discord](https://discord.gg/26VWAXU) to ask for help.
+If your problem persist, you could come on the [Discord](https://discord.gg/26VWAXU) to ask for help.
 
 If the problem you have is really a bug of the API,
 ### 2. Check if it's already reported.
