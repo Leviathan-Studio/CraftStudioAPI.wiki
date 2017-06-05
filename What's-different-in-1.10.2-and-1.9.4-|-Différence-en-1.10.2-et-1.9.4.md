@@ -12,7 +12,7 @@ There are two important things to remember:
 * You must register _**models before animations**_ or the game **will crash**.
 * You must put `dependencies = "required-after:craftstudioapi"` in your @Mod annotation of your main class or the game *may* crash.
 
-[Here is an example ;)](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/version/1.9.4/src/mod/java/com/leviathanstudio/test)
+[Here is an example ;)](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/version/1.9.4/src/mod/java/com/leviathanstudio/test).<br>
 If you can see the changes in the code [here](https://github.com/Leviathan-Studio/CraftStudioAPI/compare/master...master1.9.4).
 
 ## Différence en 1.9.4
@@ -21,5 +21,5 @@ Il y a deux points auquels il faut faire attention:
 * Vous devez enregistrer _**les modèles avant les animations**_ ou le jeu **crashera**.
 * Vous devez mettre `dependencies = "required-after:craftstudioapi"` dans l'annotations @Mod de votre classe principale ou le jeu *pourrait* crasher.
 
-[Voila un petit exemple](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/version/1.9.4/src/mod/java/com/leviathanstudio/test)
+[Voila un petit exemple](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/version/1.9.4/src/mod/java/com/leviathanstudio/test).<br>
 Vous pouvez voir les changement dans le code [ici](https://github.com/Leviathan-Studio/CraftStudioAPI/compare/master...master1.9.4).
