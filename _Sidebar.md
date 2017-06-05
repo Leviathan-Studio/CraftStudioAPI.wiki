@@ -39,6 +39,6 @@
      * Bloc (W.I.P)
      * Entité (W.I.P)
 
-○ Version of the Api[EN/FR]
-  - [What's different in 1.10.2 and 1.9.4 | Différence en 1.10.2 et 1.9.4](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/What's-different-in-1.10.2-and-1.9.4-%7C-Diff%C3%A9rence-en-1.10.2-et-1.9.4)
+○ [EN/FR] Version of the Api
   - [Release Note](https://github.com/Leviathan-Studio/CraftStudioAPI/releases/tag/0.1-beta)
+  - [What's different in 1.10.2 and 1.9.4 | Différence en 1.10.2 et 1.9.4](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/What's-different-in-1.10.2-and-1.9.4-%7C-Diff%C3%A9rence-en-1.10.2-et-1.9.4)
