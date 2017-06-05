@@ -8,7 +8,7 @@
    - [FR] [Exporter les Modèles, Animations et Texture de CraftStudio](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Exporter-les-mod%C3%A8les-et-animations-de-CraftStudio)
 
 ○ Minecraft Forge
-  - [JavaDoc](https://leviathan-studio.com/craftstudioapi/doc/)
+  - [JavaDoc](https://doc.leviathan-studio.com/craftstudioapi/)
 
   - [FR/EN] [Example Mod](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/master/src/mod)
   - [EN] Tutorials
