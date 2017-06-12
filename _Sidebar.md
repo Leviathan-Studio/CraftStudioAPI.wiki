@@ -8,15 +8,15 @@
    - [FR] [Exporter les Modèles, Animations et Texture de CraftStudio](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Exporter-les-mod%C3%A8les-et-animations-de-CraftStudio)
 
 ○ Minecraft Forge
-  - [JavaDoc](https://doc.leviathan-studio.com/craftstudioapi/)
+  - [JavaDoc](https://doc.leviathan-studio.com/craftstudioapi/)(0.1)
 
-  - [FR/EN] [Example Mod](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/master/src/mod)
+  - [FR/EN] [Example Mod](https://github.com/Leviathan-Studio/CraftStudioAPI/tree/0.2-beta/src/mod)
   - [EN] Tutorials
      * [Add the API to your project](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Add-the-API-to-your-project)
      * [How to register your resources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-register-your-resources)
      - Entities
          * [Add a render to an entity](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Add-a-render-to-an-entity)
-         * [How to animate an entity](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-animate-an-entity)
+         * [How to animate an entity](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/How-to-animate-an-entity)(0.1)
      - Blocks
          * Add a render to a block (W.I.P)
          * How to animate a block (W.I.P)
@@ -30,7 +30,7 @@
      * [Comment enregistrer vos ressources](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-enregistrer-vos-ressources)
      - Entités
         * [Ajouter un rendu à une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-ajouter-votre-mod%C3%A8le-CraftStudio-%C3%A0-une-entit%C3%A9)
-        * [Comment animer une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-animer-une-entit%C3%A9)
+        * [Comment animer une entité](https://github.com/Leviathan-Studio/CraftStudioAPI/wiki/Comment-animer-une-entit%C3%A9)(0.1)
      - Blocs
         * Ajouter un rendu à un bloc (W.I.P)
         * Comment animer un bloc (W.I.P)
