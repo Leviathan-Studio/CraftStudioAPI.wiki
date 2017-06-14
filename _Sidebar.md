@@ -41,5 +41,5 @@
 
 ○ [EN/FR] Version of the Api
   - [Release Notes](../releases)
-  - [What's different in 1.10.2 and 1.9.4 | Différence en 1.10.2 et 1.9.4](../wiki/What's-different-in-1.10.2-and-1.9.4-I-Diff%C3%A9rence-en-1.10.2-et-1.9.4)
+  - [What's different in 1.10.2 and 1.9.4 | Différence en 1.10.2 et 1.9.4](../wiki/What's-different-in-1.10.2-and-1.9.4)
   - [What's different between 0.1-beta and 0.2-beta](../wiki/%5BBreaking-changes%5D-What's-different-between-0.1-beta-and-0.2-beta)
