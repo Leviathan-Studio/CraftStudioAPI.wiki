@@ -1,6 +1,6 @@
-[○ Home](../)
+[○ Home](../wiki/)
 
-[![](../blob/master/images/discord.png)](https://discord.gg/26VWAXU)
+[![](https://github.com/Leviathan-Studio/CraftStudioAPI/blob/master/images/discord.png)](https://discord.gg/26VWAXU)
 
 ○ CraftStudio
    - [EN] [Export CraftStudio's Model(s), Animation(s) and Texture](../wiki/Export-CraftStudio's-Model(s)---Animation(s)-and-Texture)
