@@ -16,7 +16,7 @@
      * [How to register your resources](../wiki/How-to-register-your-resources)
      - Entities
          * [Add a render to an entity](../wiki/Add-a-render-to-an-entity)
-         * [How to animate an entity](../wiki/How-to-animate-an-entity)(0.1)
+         * [How to animate an entity](../wiki/How-to-animate-an-entity)
      - Blocks
          * Add a render to a block (W.I.P)
          * How to animate a block (W.I.P)
