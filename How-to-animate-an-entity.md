@@ -13,28 +13,20 @@ You are going to need a simple entity ready to be animated.
 ```java
 public class EntityTest extends EntityAnimal implements IAnimated
 {
-    protected AnimationHandler animHandler = CraftStudioApi.getNewAnimationHandler(this);
+    protected static AnimationHandler animHandler = CraftStudioApi.getNewAnimationHandler(EntityTest.class);
+
+    static {
+        EntityTest.animHandler.addAnim(Mod_Test.MODID, "your_animation", "your_model", false);
+    }
 
     public EntityTest2(World par1World) {
         super(par1World);
-        this.animHandler.addAnim(Mod_Test.MODID, "your_animation", "your_model", false);
-        this.setSize(1.0F, 1.5F);
-    }
-
-    @Override
-    protected void applyEntityAttributes() {
-        super.applyEntityAttributes();
-        this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).setBaseValue(4.0D);
+        EntityTest.animHandler.addAnimated(this);
     }
 
     @Override
     public AnimationHandler getAnimationHandler() {
-        return this.animHandler;
-    }
-
-    @Override
-    public EntityAgeable createChild(EntityAgeable ageable) {
-        return null;
+        return EntityTest.animHandler;
     }
 
     @Override
@@ -47,12 +39,12 @@ public class EntityTest extends EntityAnimal implements IAnimated
 You'll need to implement the `IAnimated` interface to your entity class.
 And so the two functions `getAnimationHandler()` and `getUUID()`
 
-Then create a variable of type `AnimationHandler`, name it as you wish, `animHandler` for example, and set it with the `getNewAnimationHandler()` function from the `CraftStudioAPI` class, with `this`, the entity to animate, as the argument.
+Then create a static variable of type `AnimationHandler`, name it as you wish, `animHandler` for example, and set it with the `getNewAnimationHandler()` function from the `CraftStudioApi` class, with `YourEntityClass.class`, the class of the entities that will be animated, as the argument.
 
 You should have something like this:
 
 ```java
-protected AnimationHandler animHandler = CraftStudioApi.getNewAnimationHandler(this);
+protected static AnimationHandler animHandler = CraftStudioApi.getNewAnimationHandler(EntityTest.class);
 ```
 
 Don't forget to return this variable with the `getAnimationHandler()` function.
@@ -60,7 +52,7 @@ Don't forget to return this variable with the `getAnimationHandler()` function.
 ```java
     @Override
     public AnimationHandler getAnimationHandler() {
-        return this.animHandler;
+        return EntityTest.animHandler;
     }
 ```
 
@@ -77,14 +69,14 @@ We have everything needed to register and start animations with our entity.
 
 ***
 
-Adding animations to the entity is done through its constructor:
+Adding animations to the entity is done through a `static` block:
 
-You just need to call the `AnimationHandler` through its *getter*, `getAnimationHandler()` and use its `addAnim()` method. This method has different variant, the [JavDoc](https://leviathan-studio.com/craftstudioapi/doc/) can help you with them!
+You just need to call the `AnimationHandler` and use its `addAnim()` method. This method has different variant, the [JavDoc](https://leviathan-studio.com/craftstudioapi/doc/) can help you with them!
 
 _**The `addAnim()` methods always start with the ID of your mod (modid)**_
 
 ```java
-this.getAnimationHandler().addAnim(Mod_Test.MODID, "your_animation", "model_to_animate", false);
+EntityTest.animHandler.addAnim(Mod_Test.MODID, "your_animation", "model_to_animate", false);
 ```
 
 The rest of the parameters are:
@@ -99,13 +91,13 @@ The rest of the parameters are:
 You can also to add a reverse animation to your entity.
 
 ```java
-this.getAnimationHandler().addAnim(Mod_Test.MODID, "new_animation", "animation_to_reverse");
+EntityTest.animHandler.addAnim(Mod_Test.MODID, "new_animation", "animation_to_reverse");
 ```
 
 For example, the second parameters is the name of the new animation, which will be the other animation backward.
 
 ```java
-this.getAnimationHandler().addAnim(Mod_Test.MODID, "close_door", "open_door");
+EntityTest.animHandler.addAnim(Mod_Test.MODID, "close_door", "open_door");
 ```
 
 For this example, I created the animation "close_door" which is the registered animation "open_door" played backward.
@@ -116,14 +108,13 @@ You have also the possibility to add an *hard-coded* animation, which mean that 
 
 For example, if you want to add an animation were the entity look around.
 
-You are lucky because we've donne it for you and the animation is integrated in the API!
+You are lucky because we've donne it for you and the animation is in the [animation pack](../tree/master/src/mod/java/com/leviathanstudio/test/pack/animation)!
 
 ```java
-this.animHandler.addAnim(Mod_Test.MODID, "lootAt", "model_to_animate", new AnimationLootAt(this, "Head"));
+EntityTest.animHandler.addAnim(Mod_Test.MODID, "lootAt", "model_to_animate", new AnimationLootAt(this, "Head"));
 ```
 
-We use the process as before, we give the `modid`, the name of the animation, the model that must be animate and finaly a new instance of our custom animation: `new AnimationLookAt(this, "Head")`<br>
-`this` is the entity that will be animated<br>
+We use the process as before, we give the `modid`, the name of the animation, the model that must be animate and finaly a new instance of our custom animation: `new AnimationLookAt("Head")`<br>
 `"Head"` is the name of the block that reprensent the head of your model.
 
 If you want more information, you can check the [JavaDoc](https://leviathan-studio.com/craftstudioapi/doc/)
