@@ -21,9 +21,6 @@
          * Add a render to a block (W.I.P)
          * How to animate a block (W.I.P)
      * [Distibute your mod with the API](../wiki/Distribute-your-mod-with-the-API)
-  - [EN] Tips & Tricks
-     * Block (W.I.P)
-     * [Entity](../wiki/Entity's-Tips-&-Tricks)
 
   - [FR] Tutoriels
      * [Ajouter l'API à votre projet](../wiki/Ajouter-l'API-%C3%A0-votre-projet)
@@ -35,9 +32,6 @@
         * Ajouter un rendu à un bloc (W.I.P)
         * Comment animer un bloc (W.I.P)
      * [Distribuer votre mod avec l'API](../wiki/Distribuer-votre-mod-avec-l'API)
-  - [FR] Trucs et astuces
-     * Bloc (W.I.P)
-     * Entité (W.I.P)
 
 ○ [EN/FR] Version of the Api
   - [Release Notes](../releases)
