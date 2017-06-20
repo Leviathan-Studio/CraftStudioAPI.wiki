@@ -21,11 +21,11 @@ dependencies {
 
 Then change the two parameters:
 
-Replace `[API-VERSION]` by the version of the API (Ex: `0.2.73`)<br>
+Replace `[API-VERSION]` by the version of the API (Ex: `0.3.0.86`)<br>
 Replace `[MINECRAFT-VERSION]` by the minecraft version of the API, (Ex: `1.11.2`)
 Remove the bracket of `[-beta]` if you are using a beta version, completely remove it otherwise.
 
-You should have something like this: `com.leviathanstudio:CraftStudio:0.2.73-mc1.11.2-beta`
+You should have something like this: `com.leviathanstudio:CraftStudio:0.3.0.86-mc1.11.2-beta`
 
 You can find the list of all version [here](https://github.com/Leviathan-Studio/CraftStudioAPI/releases) or directly on the [maven](http://maven.leviathan-studio.com/artifactory/leviathan/com/leviathanstudio/CraftStudio/)
 
