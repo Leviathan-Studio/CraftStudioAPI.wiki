@@ -10,13 +10,13 @@
 ○ Minecraft Forge
   - [JavaDoc](https://doc.leviathan-studio.com/craftstudioapi/)(0.1)
 
-  - [FR/EN] [Example Mod](../tree/0.2.1-beta/src/mod)
+  - [FR/EN] [Example Mod](../tree/0.3-beta/src/mod)
   - [EN] Tutorials
      * [Add the API to your project](../wiki/Add-the-API-to-your-project)
      * [How to register your resources](../wiki/How-to-register-your-resources)
      - Entities
          * [Add a render to an entity](../wiki/Add-a-render-to-an-entity)
-         * [How to animate an entity](../wiki/How-to-animate-an-entity)
+         * [How to animate an entity](../wiki/How-to-animate-an-entity)(0.2.1)
      - Blocks
          * Add a render to a block (W.I.P)
          * How to animate a block (W.I.P)
