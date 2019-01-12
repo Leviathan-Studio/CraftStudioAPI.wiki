@@ -10,7 +10,7 @@ Add thes lignes to the build.gradle:
 repositories {
     maven {
         name = "leviathan"
-        url = "http://maven.leviathan-studio.com/artifactory/leviathan/"
+        url = "https://repo.leviathan-studio.com/leviathan/"
     }
 }
 
